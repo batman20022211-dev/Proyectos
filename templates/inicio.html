@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Links</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='c.css') }}">
+</head>
+<body>
+    <main class="hero">
+        <div class="saludo">👋</div>
+        <h1>¡HOLA, <span class="brillo">bienvenido</span>!</h1>
+        <p class="subtitulo">a nuestros proyectos con HTML, CSS, algo de JavaScript y Flask</p>
+        <div class="etiquetas">
+            <span class="etiqueta">HTML</span>
+            <span class="etiqueta">CSS</span>
+            <span class="etiqueta">JavaScript</span>
+            <span class="etiqueta">Flask</span>
+        </div>
+        <a class="boton" href="{{ url_for('links') }}">Ver proyectos</a>
+    </main>
+    <script src="{{ url_for('static', filename='fondo.js') }}"></script>
+</body>
+</html>

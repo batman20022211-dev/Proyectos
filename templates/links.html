@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Links</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='c.css') }}">
+</head>
+<body>
+    <main>
+        <h1>Nuestros <span class="brillo">proyectos</span></h1>
+        <ul class="proyectos">
+            {% for p in proyectos %}
+            <li style="--i: {{ loop.index0 }}">
+                <a href="{{ p.url }}" target="_blank" rel="noopener">
+                    <span class="icono">{{ p.icono }}</span>
+                    <span class="nombre">{{ p.nombre }}</span>
+                    <span class="flecha">→</span>
+                </a>
+            </li>
+            {% endfor %}
+        </ul>
+        <div class="centro">
+            <a class="boton" href="{{ url_for('inicio') }}">← Volver</a>
+        </div>
+    </main>
+    <script src="{{ url_for('static', filename='fondo.js') }}"></script>
+</body>
+</html>
